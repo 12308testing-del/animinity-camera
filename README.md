@@ -1,18 +1,18 @@
 # Animinity Camera
 **Your face is optional.** An animated Windows 11 x64 virtual camera for characters you own.
 
-## Download 0.7.0 public engineering beta
-[Animinity Camera — Windows setup](https://github.com/12308testing-del/animinity-camera/releases/tag/v0.7.0-public-beta)
+## Download 0.7.1 public engineering beta
+[Animinity Camera — Windows setup](https://github.com/12308testing-del/animinity-camera/releases/tag/v0.7.1-public-beta)
 
-The beta includes an owned-character portrait picker with warm switching, six illustrated 3D-style reactions, BRB text, locally customizable backgrounds and desk finishes, voice sensitivity, and calibrated mouse and keyboard reactions. New in 0.7.0: BRB freezes and softly blurs the full composed avatar scene with centered editable text, approved 3D popcorn icon, and a smooth return. It is a visual intermission, not a microphone mute or camera disconnect.
+The beta includes an owned-character portrait picker with warm switching, six illustrated 3D-style reactions, BRB text, locally customizable backgrounds and desk finishes, voice sensitivity, and calibrated mouse and keyboard reactions. New in 0.7.1: BRB freezes and softly blurs the full composed avatar scene with centered editable text, approved 3D popcorn icon, and a smooth return. It is a visual intermission, not a microphone mute or camera disconnect.
 
-**Unsigned Windows beta:** 139 source tests executed (136 passed, three expected platform/GUI skips), compiled and verified packaging. Independent fresh-machine install, Discord camera capture, lifecycle and uninstall testing, code signing, and security review remain pending. Do not bypass Windows security protections. Existing beta users: close the camera and call apps, then uninstall the previous beta before installing 0.7.0. Setup refuses to overwrite an existing COM source or installation path.
+**Unsigned Windows beta:** 143 source tests executed (140 passed, three expected platform/GUI skips), compiled and verified packaging. Independent fresh-machine install, Discord camera capture, lifecycle and uninstall testing, code signing, and security review remain pending. Do not bypass Windows security protections. Existing beta users: close the camera and call apps, then uninstall the previous beta before installing 0.7.1. Setup refuses to overwrite an existing COM source or installation path.
 
 The virtual camera requires a Windows 11 x64 machine and a valid claimed identity.
 
-- Installer SHA-256: `6b25afe24d4d1ff525fd646527cb98bdd9fc954208777b5b787f34e116581cbe`
-- Source ZIP SHA-256: `611df1b766f816d553c8cb4a47976043406b0718267c9669299b437ed1db63e4`
-- [Download client source, tests, and packaging](Animinity-Camera-0.7.0-Studio-Source-Final.zip)
+- Installer SHA-256: `4e3b1d4742f5a495dc7c706cb53de14709a80601636bda2afdae7cce27ac5bf8`
+- Source ZIP SHA-256: `7c6c6637f64a4b7545e689695532a634d1ea54eccc055388dc516c9ec55f4df3`
+- [Download client source, tests, and packaging](Animinity-Camera-0.7.1-Source.zip)
 - [Security and privacy](SECURITY.md) · [Rights and third-party notices](NOTICE.md)
 
 ## Privacy-minded design
@@ -25,6 +25,8 @@ The source archive includes the Python/Tk companion, native Media Foundation cod
 
 The code is visible for inspection and beta use. The adapted Microsoft sample retains its upstream MIT license; original branding/art are not generally licensed for reuse. See [NOTICE.md](NOTICE.md). No security guarantee or independent audit is claimed.
 
-## Camera Studio 0.7.0
+## Camera Studio 0.7.1
 
 The native main camera has direct reactions, a shortcut editor button and a dedicated Studio for visual scene choices, clear voice response presets with optional advanced timing, and six configurable reaction slots. Select one of the included six icons for each slot or BRB; preferences save locally. BRB freezes the background and gives the foreground icon subtle motion. No new permissions, microphone recordings, webcam capture, or external icon assets. The isolated compositor test and Windows non-GUI tests passed. Actual native widget rendering, interactive GUI acceptance and Discord capture still need a separate test environment.
+
+**0.7.1 compatibility patch:** supports one additional numeric private flattened-frame ID through existing scoped authorization. No changes to Camera Studio controls, backend access requirements, or bundled artwork. Private names are server-supplied only.
