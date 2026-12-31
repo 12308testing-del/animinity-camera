@@ -21,8 +21,9 @@ Independent clean-machine install, launch, Camera app and Discord frame capture,
 
 Report vulnerabilities privately with version and reproducible behavior. Do not send passwords, private keys, claim codes or account/session data.
 
-BRB in 0.7.2 freezes only the already-composed avatar scene in RAM, darkens and blurs it; it never captures the desktop or physical camera. The editable text is local and only visible in emitted synthetic camera pixels. This is a visual intermission, not a microphone mute or a virtual-camera disconnect. Clearing, stopping or signing out releases the paused scene.
+BRB in 0.8.0 freezes only the already-composed avatar scene in RAM, darkens and blurs it; it never captures the desktop or physical camera. The editable text is local and only visible in emitted synthetic camera pixels. This is a visual intermission, not a microphone mute or a virtual-camera disconnect. Clearing, stopping or signing out releases the paused scene.
 
-Icon choice preferences accept only six fixed bundled icon names and no user-supplied asset path or URL. The BRB icon motion is independent of input; the avatar scene remains frozen and no physical webcam is accessed.
 
-Idempotent session checks and scoped frame requests retry only transient network or server responses (maximum three total attempts). One-time exchange, switch commit, and logout are never silently replayed. Validation and authorization failures remain fail-closed. Stage messages contain no server response bodies, credentials, or private identifiers.
+Camera Studio: scene presets, voice response presets and expandable timing, optional app-focused shortcuts, and six curated icon choices are editable locally. The selected icon name for each slot is saved with local preferences; custom external icons are not loaded. BRB freezes the avatar-only scene with local icon motion. No additional global input access or capture is introduced.
+
+HD output maintains the same 640×360 latest-only authenticated local pipe and access policy. An in-memory single-frame scaler cache is cleared on stale/failed transport, stop, pause and stream reset. No new input capture, storage or network access.
