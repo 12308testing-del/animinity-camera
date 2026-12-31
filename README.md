@@ -1,8 +1,8 @@
 # Animinity Camera
 **Your face is optional.** An owner-scoped Windows 11 x64 virtual-camera companion.
 
-## 0.8.5 public engineering beta
-Responsive native rounded controls, five local app palettes and custom contrast-adjusted accent; separately customizable camera scene, voice, desk and reactions. One Mouse & clicks opt-in covers connected visible preview and camera, defaults off for new users, is remembered locally after explicit selection, and can be revoked anytime. Keyboard/mic remain camera-only, never stored as consent. Start/stop camera does not require a second mouse toggle. Sign-out, close and entitlement expiration shut down input.
+## 0.8.6 public voice studio engineering beta
+Responsive native rounded controls, five local app palettes and custom contrast-adjusted accent; separately customizable camera scene, voice, desk and reactions. One Mouse & clicks opt-in covers connected visible preview and camera, defaults off for new users, is remembered locally after explicit selection, and can be revoked anytime. Keyboard remains camera-only, never stored as consent. Microphone level test is separate session-only opt-in for preview or camera; no recording or peak trace. Voice Studio now provides logarithmic sensitivity, exact editable values, live meter, live timing preview, save, and Windows default endpoint role selection. Start/stop camera does not require a second mouse toggle. Sign-out, close and entitlement expiration shut down input.
 
 ## Native original-quality and HD catalog
 No blanket enlargement. Characters without a verified original-detail HD pack retain their original 640x360 output, including NV12/RGB32/YUY2 formats. Only a verified ready, current-revision HD pack enables 1920x1080 NV12 at 30fps; compatible 720p and 360p choices remain. Actual call-app quality depends on its selected media type. A cross-quality switch from HD to an SD-only identity stops the camera rather than stretching. Choose Original 360p or Native HD 1080p before starting; HD is selectable only when a verified pack is loaded. Stop/restart after changing the output quality.
@@ -14,6 +14,6 @@ The client and native source, tests, pinned dependencies, third-party notices an
 
 Original Microsoft sample components retain their upstream MIT notices; original branding and artwork are not generally licensed for reuse. See NOTICE.md and SECURITY.md.
 
-## Download 0.8.5 public engineering beta
+## Download 0.8.6 public engineering beta
 
-[Windows setup and exact inspectable source](https://github.com/12308testing-del/animinity-camera/releases/tag/v0.8.5-public-beta). Close camera and calling apps before updating. Windows 11 x64 unsigned engineering beta; code signing and independent fresh-machine/Discord/security acceptance remain pending. 180 Windows tests: 178 passed, two expected skips. Source and installer checksums supplied in SHA256SUMS.txt. Previous beta releases remain available.
+[Windows setup and exact inspectable source](https://github.com/12308testing-del/animinity-camera/releases/tag/v0.8.6-public-beta). Close camera and calling apps before updating. Windows 11 x64 unsigned engineering beta; code signing, independent fresh-machine installation and actual physical microphone/Discord capture on this release remain pending. 188 tests: 184 passed, four expected skips; separate authorized-art ramp tests 3/3 passed, synthetic Windows voice interface verified at 100% and 150% display scaling. Source and installer checksums supplied in SHA256SUMS.txt. Previous beta releases remain available.
