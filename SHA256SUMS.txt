@@ -1,2 +1,2 @@
-2ddeb76fc3eaec8eeadb09ea909f91ebfd3d0d55b9bfd898d16802146f99e5bb  Animinity-Camera-0.8.6-Source.zip
-6566207792abcf822a605c1d260ec5ea36052f8617aa6b79ecfd2c9f383bc4b7  AniminityCamera-PublicBeta-0.8.6-Setup-x64.exe
+e4ec9ba1fe1c14d034d97ac42fe85d908b04bcfca127e0aa0cb8d42ee19f9a97  AniminityCamera-PublicBeta-0.8.7-Setup-x64.exe
+0f52579f62deb7852b90d5030bc133062344e942ec06ce3a2be369f248c8504b  Animinity-Camera-0.8.7-Source.zip
