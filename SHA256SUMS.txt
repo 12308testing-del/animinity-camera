@@ -1,0 +1,2 @@
+2ce2db08d86f705cf8a6a0f7a96d48b95b5541a9a1c335741f9e6f098cb2bf43  AniminityCamera-PublicBeta-Setup-x64.exe
+8e079f6a41e7b2bd54257ea2740426ae20e7b83fcf82ac653e0d4124a83ba1ff  Animinity-Camera-Public-Beta-Source-Final.zip
