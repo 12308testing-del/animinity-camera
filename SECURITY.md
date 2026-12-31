@@ -20,3 +20,5 @@ This is source-visible, unsigned engineering beta software. Release page supplie
 Independent clean-machine install, launch, Camera app and Discord frame capture, stop/logout/crash, multi-user denial, locked files and clean uninstall; supply-chain review; entitlement/API review; publisher code-signing and independent security audit. Test results alone are not a security certificate.
 
 Report vulnerabilities privately with version and reproducible behavior. Do not send passwords, private keys, claim codes or account/session data.
+
+BRB in 0.6.1 freezes only the already-composed avatar scene in RAM, darkens and blurs it; it never captures the desktop or physical camera. The editable text is local and only visible in emitted synthetic camera pixels. This is a visual intermission, not a microphone mute or a virtual-camera disconnect. Clearing, stopping or signing out releases the paused scene.

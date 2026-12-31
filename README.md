@@ -1,16 +1,18 @@
 # Animinity Camera
 **Your face is optional.** An animated Windows 11 x64 virtual camera for characters you own.
 
-## Download the public engineering beta
-[Animinity Camera — Windows setup](https://github.com/12308testing-del/animinity-camera/releases/tag/v0.6.0-public-beta)
+## Download 0.6.1 public engineering beta
+[Animinity Camera — Windows setup](https://github.com/12308testing-del/animinity-camera/releases/tag/v0.6.1-public-beta)
 
-The beta includes an owned-character portrait picker with warm switching, six illustrated 3D-style reactions, BRB text, locally customizable backgrounds and desk finishes, voice sensitivity, and calibrated mouse and keyboard reactions.
+The beta includes an owned-character portrait picker with warm switching, six illustrated 3D-style reactions, BRB text, locally customizable backgrounds and desk finishes, voice sensitivity, and calibrated mouse and keyboard reactions. New in 0.6.1: BRB freezes and softly blurs the full composed avatar scene with centered editable text, approved 3D popcorn icon, and a smooth return. It is a visual intermission, not a microphone mute or camera disconnect.
 
-**Unsigned Windows beta:** 129 source tests executed (127 passed, two expected skips), compiled and verified packaging. Independent fresh-machine install, Discord camera capture, lifecycle and uninstall testing, code signing, and security review remain pending. Do not bypass Windows security protections. The virtual camera requires a Windows 11 x64 machine and a valid claimed identity.
+**Unsigned Windows beta:** 134 source tests executed (132 passed, two expected skips), compiled and verified packaging. Independent fresh-machine install, Discord camera capture, lifecycle and uninstall testing, code signing, and security review remain pending. Do not bypass Windows security protections. Existing beta users: close the camera and call apps, then uninstall the previous beta before installing 0.6.1. Setup refuses to overwrite an existing COM source or installation path.
 
-- Installer SHA-256: `2ce2db08d86f705cf8a6a0f7a96d48b95b5541a9a1c335741f9e6f098cb2bf43`
-- Source ZIP SHA-256: `8e079f6a41e7b2bd54257ea2740426ae20e7b83fcf82ac653e0d4124a83ba1ff`
-- [Download client source, tests, and packaging](Animinity-Camera-Public-Beta-Source-Final.zip)
+The virtual camera requires a Windows 11 x64 machine and a valid claimed identity.
+
+- Installer SHA-256: `e8b47f5ecc4b64e3621ab58cf234275f7458541ba4a85ec9dab879bab7775515`
+- Source ZIP SHA-256: `79ceea9bb52dafb0ddd44184904ee4e900a6b904422a17f862d485a74b8b9970`
+- [Download client source, tests, and packaging](Animinity-Camera-0.6.1-BRB-Source.zip)
 - [Security and privacy](SECURITY.md) · [Rights and third-party notices](NOTICE.md)
 
 ## Privacy-minded design
