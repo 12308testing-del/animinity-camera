@@ -21,9 +21,11 @@ Independent clean-machine install, launch, Camera app and Discord frame capture,
 
 Report vulnerabilities privately with version and reproducible behavior. Do not send passwords, private keys, claim codes or account/session data.
 
-BRB in 0.8.0 freezes only the already-composed avatar scene in RAM, darkens and blurs it; it never captures the desktop or physical camera. The editable text is local and only visible in emitted synthetic camera pixels. This is a visual intermission, not a microphone mute or a virtual-camera disconnect. Clearing, stopping or signing out releases the paused scene.
+BRB freezes only the already-composed avatar scene in RAM, darkens and blurs it; it never captures the desktop or physical camera. The editable text is local and only visible in emitted synthetic camera pixels. This is a visual intermission, not a microphone mute or a virtual-camera disconnect. Clearing, stopping or signing out releases the paused scene.
 
 
 Camera Studio: scene presets, voice response presets and expandable timing, optional app-focused shortcuts, and six curated icon choices are editable locally. The selected icon name for each slot is saved with local preferences; custom external icons are not loaded. BRB freezes the avatar-only scene with local icon motion. No additional global input access or capture is introduced.
 
 HD output maintains the same 640×360 latest-only authenticated local pipe and access policy. An in-memory single-frame scaler cache is cleared on stale/failed transport, stop, pause and stream reset. No new input capture, storage or network access.
+
+General HD retrieval uses only fixed official HTTPS paths for supported numeric IDs; exact SD and HD revision headers, payload SHA, object size/RIFF geometry/digest and grant expiry are validated. Missing HD manifest can preserve original SD. The checked decoded full bases and bounded patch cache exist only in memory for the current grant; current binding is reverified while active. No new raw artist layers, private identity keys, arbitrary paths, or permanent cache.
